@@ -1,0 +1,37 @@
+div{
+    width: 100%;
+    height: 300px;
+}
+.tarolo{
+    display: flex;
+    flex-direction: row;
+}
+.zold{
+    background-color: green;
+    height: 100%;
+    flex: 1;
+}
+.sarga{
+    background-color: yellow;
+    height: 100%;
+    flex: 1;
+}
+.lila{
+    background-color: purple;
+    height: 100%;
+    flex: 1;
+}
+.szeles{
+    flex: 2;
+}
+.tarolo3{
+    display: flex;
+    flex-direction: row-reverse;
+}
+.tarolo4{
+    display: flex;
+    flex-direction: column;
+}
+.order{
+    order: 3;
+}
